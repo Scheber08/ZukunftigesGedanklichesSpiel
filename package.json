@@ -28,28 +28,28 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.3.3",
-    "@astrojs/svelte": "^9.0.1",
-    "@lucide/astro": "^1.48.0",
-    "@lucide/svelte": "^1.48.0",
+    "@astrojs/svelte": "^9.1.7",
+    "@lucide/astro": "^1.94.0",
+    "@lucide/svelte": "^1.94.0",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.117.2",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.5",
+    "@supabase/supabase-js": "^2.120.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
     "country-flag-icons": "^1.6.20",
-    "marked": "^18.0.14",
-    "simple-icons": "^16.33.0",
-    "svelte": "^5.57.1",
+    "marked": "^18.4.2",
+    "simple-icons": "^16.41.0",
+    "svelte": "^5.61.1",
     "tailwindcss": "^4.3.3",
-    "vanilla-cookieconsent": "^3.1.0"
+    "vanilla-cookieconsent": "^3.3.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^22.20.4",
-    "svelte-check": "^4.7.6",
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "svelte-check": "^4.8.1",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.2",
-    "wrangler": "^4.143.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0"
   }
 }
